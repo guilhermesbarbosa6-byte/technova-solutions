@@ -1,170 +1,281 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" id="topo">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Descrição institucional da Tech Soluions para SEO">
+    <meta name="description" content="Descrição institucional da Tech Solutions para SEO">
+    <title>Tech Solutions | Soluções Tecnológicas Inovadoras</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
-<body id="body">
-    <header>
-        <div>
 
-            <nav>
-                <ul>
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#sobre">Sobre</a></li>
-                    <li><a href="#servicos">Serviços</a></li>
-                    <li><a href="#Blog">Blog</a></li>
-                    <li><a href="#contato">Contato</a></li>
+<body id="body">
+    <header class="topo">
+        <div class="miolo nav-flex">
+            <a href="#topo" aria-label="Início Tech Solutions"><img src="/img/Captura de tela 2026-11-18 131556.png" alt="Logo Tech Solutions"
+                    class="logo-img" width="68" height="68"></a>
+            <nav aria-label="Menu Principal">
+                <ul class="menu">
+                    <li><a href="#inicio">HOME</a></li>
+                    <li><a href="#sobre">SOBRE</a></li>
+                    <li><a href="#servicos">SERVIÇOS</a></li>
+                    <li><a href="#blog">BLOG</a></li>
+                    <li><a href="#contato">CONTATO</a></li>
                 </ul>
             </nav>
         </div>
     </header>
-
     <main>
-        <section id="inicio" class="hero">
+        <section id="inicio" class="hero-topo">
             <h1>Bem-vindo à Tech Solutions</h1>
             <p>Oferecemos soluções tecnológicas inovadoras para impulsionar o seu negócio.</p>
             <a href="#contato" class="btn">Entre em Contato</a>
-
-            <div>
-                <h2>Pincipais destaques</h2>
-                <figure>
-                    <img src="caminho/para/imagem.jpg" alt="Servidores de alta performance">
-                    <figcaption><strong>Servidores de alta performance</strong></figcaption>
-                </figure>
-                <figure>
-                    <img src="caminho/para/imagem2.jpg" alt="Suporte técnico 24/7">
-                    <figcaption><strong>Suporte técnico 24/7</strong></figcaption>
-                </figure>
-                <figure>
-                    <img src="caminho/para/imagem3.jpg" alt="Soluções personalizadas">
-                    <figcaption><strong>Soluções personalizadas</strong></figcaption>
-                </figure>
+        </section>
+        <section class="faixa">
+            <div class="miolo linha-flex">
+                <div class="col-esq"><img src="/img/Captura de tela 2026-11-18 131556.png" alt="Logo Tech Solutions" class="logo-img" width="80"
+                        height="80">
+                    <h2>Principais destaques</h2>
+                </div>
+                <div class="col-dir galeria-snap">
+                    <figure class="card-branco card-destaque"><img src="/img/servidores.jpg"
+                            alt="Servidores de alta performance" width="240" height="110">
+                        <figcaption><strong>Servidores de alta performance</strong></figcaption>
+                    </figure>
+                    <figure class="card-branco card-destaque"><img src="/img/suporte.jpg" alt="Suporte técnico 24/7"
+                            width="240" height="110">
+                        <figcaption><strong>Suporte técnico 24/7</strong></figcaption>
+                    </figure>
+                    <figure class="card-branco card-destaque"><img src="/img/soluções.jpg" alt="Soluções personalizadas"
+                            width="240" height="110">
+                        <figcaption><strong>Soluções personalizadas</strong></figcaption>
+                    </figure>
+                </div>
             </div>
         </section>
-
-        <section id="sobre" class="sobre">
-            <h2>Sobre Nós</h2>
-            <h3>Missão</h3>
-            <p>A Tech Solutions é uma empresa dedicada a fornecer soluções tecnológicas de ponta para empresas de todos os tamanhos. Nossa missão é ajudar nossos clientes a alcançar seus objetivos através da inovação e da tecnologia.</p>
-            <h3>Visão</h3>
-            <p>Objetivo da Tech Solutions é ser reconhecida como líder em soluções tecnológicas inovadoras, contribuindo para o crescimento e sucesso de seus clientes.</p>
-            <h3>Valores</h3>
-            <ul>
-                <li>Inovação</li>
-                <li>Compromisso com o cliente</li>
-                <li>Excelência</li>
-                <li>Transparência</li>
-            </ul>
-            <article>
-                <h2>Equipe</h2>
-                <h4>Fabruio</h4>
-                <p><strong>Desenvolvedor Web e Consultor em TI especializado em soluções tecnológicas com 5 anos de experiência.</strong></p>
-                <img src="foto.fabruio.jpg" alt="Membro fabruio da equipe da Tech Solutions, experiente em desenvolvimento web e consultoria em TI.">
-                <h4>Maria</h4>
-                <p><strong>Analista de Sistemas e Especialista em Segurança da Informação com 7 anos de experiência.</strong></p>
-                <img src="foto.maria.jpg" alt="Membro maria da equipe da Tech Solutions, experiente em análise de sistemas e segurança da informação.">
-                <h4>João</h4>
-                <p><strong>Gerente de Projetos e Consultor em Transformação Digital com 10 anos de experiência.</strong></p>
-                <img src="foto.joao.jpg" alt="Membro joão da equipe da Tech Solutions, experiente em gerenciamento de projetos e consultoria em transformação digital.">
-            </article>
-
-                
-        </section>
-
-      <section id="servicos">
-            <h2>Catálogo de Serviços</h2>
-            <p>Conheça nossas frentes de atuação desenhadas para escalar a sua operação.</p>
-
-            <div>
-                <article>
-                    <h3>Desenvolvimento Web &amp; Mobile</h3>
-                    <p>Criação de plataformas digitais responsivas, APIs robustas e aplicativos nativos focados na experiência do usuário.</p>
-                </article>
-
-                <article>
-                    <h3>Arquitetura Cloud &amp; DevOps</h3>
-                    <p>Implantação, monitoramento 24/7 e otimização de custos em ambientes AWS, Azure e Google Cloud.</p>
-                </article>
-
-                <article>
-                    <h3>Consultoria em Cibersegurança</h3>
-                    <p>Auditoria de vulnerabilidades, adequação à LGPD e implementação de protocolos avançados de proteção de dados.</p>
-                </article>
+        <section id="sobre" class="faixa">
+            <div class="miolo linha-flex">
+                <div class="col-esq"><img src="/img/Captura de tela 2026-11-18 131556.png" alt="Logo Tech Solutions" class="logo-img" width="80"
+                        height="80">
+                    <h2>Sobre Nós</h2>
+                </div>
+                <div class="col-dir grade-3">
+                    <div class="card-branco">
+                        <h3>Missão:</h3>
+                        <p>A Tech Solutions é uma empresa dedicada a fornecer soluções tecnológicas de ponta para
+                            empresas de todos os tamanhos.</p>
+                    </div>
+                    <div class="card-branco">
+                        <h3>Visão:</h3>
+                        <p>A Tech Solutions busca ser líder em inovação tecnológica para impulsionar o sucesso de seus
+                            clientes.</p>
+                    </div>
+                    <div class="card-branco">
+                        <h3>Valores:</h3>
+                        <ul>
+                            <li>Inovação</li>
+                            <li>Compromisso com o cliente</li>
+                            <li>Excelência</li>
+                            <li>Transparência</li>
+                        </ul>
+                    </div>
+                </div>
             </div>
-<h3>Comparativo de planos Corporativos</h3>
-            <table = border="1">
-                <caption>Recursos e níveis de suporte incluídos nos planos mensais da TechNova Solutions</caption>
-                <thead>
-                    <tr>
-                        <th scope="col">Recurso / Benefício</th>
-                        <th scope="col">Plano Start</th>
-                        <th scope="col">Plano Business</th>
-                        <th scope="col">Plano Enterprise</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <th scope="row">Monitoramento de Infraestrutura</th>
-                        <td>Horário Comercial</td>
-                        <td colspan="2">Monitoramento Contínuo 24/7</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Backup Automatizado</th>
-                        <td>Diário (Retenção 7 dias)</td>
-                        <td>A cada 6 horas</td>
-                        <td>Em tempo real (Multi-região)</td>
-                    </tr>
-                    <tr>
-                        <th scope="row" rowspan="2">Suporte Técnico</th>
-                        <td>Via E-mail e Chamados</td>
-                        <td>Chat e Telefone</td>
-                        <td>Gerente de Conta Dedicado</td>
-                    </tr>
-                    <tr>
-                        <td>SLA de 24 horas</td>
-                        <td>SLA de 4 horas</td>
-                        <td>SLA de 30 minutos</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Auditoria de Segurança (LGPD)</th>
-                        <td>Anual</td>
-                        <td>Semestral</td>
-                        <td>Mensal + Testes de Invasão</td>
-                    </tr>
-                </tbody>
-                <tfoot>
-                    <tr>
-                        <th scope="row">Investimento Mensal</th>
-                        <td>R$ 1.490,00</td>
-                        <td>R$ 3.890,00</td>
-                        <td>Sob Consulta</td>
-                    </tr>
-                </tfoot>
-            </table>
         </section>
-
-        <section id="blog">
-            <h2>Blog & Artigos</h2>
-            <p>Processos manuais consomem tempo e freiam o crescimento do seu negócio. Investir nas ferramentas digitais certas transforma a sua rotina e gera resultados reais:
-• Mais agilidade: A automação elimina tarefas repetitivas e aumenta a produtividade da equipe.
-• Menos erros: Sistemas modernos organizam seus dados e evitam o retrabalho.
-• Clientes satisfeitos: Um atendimento mais rápido e eficiente fortalece a sua marca.
-Na Tech Solutions, criamos soluções tecnológicas inovadoras para acelerar o sucesso da sua empresa.</p>
+        <section class="faixa">
+            <div class="miolo linha-flex">
+                <div class="col-esq"><img src="/img/Captura de tela 2026-11-18 131556.png" alt="Logo Tech Solutions" class="logo-img" width="80"
+                        height="80">
+                    <h2>EQUIPE</h2>
+                </div>
+                <div class="col-dir grade-3">
+                    <article class="card-equipe">
+                        <h3>Fabrício</h3><img src="/img/fabricio.jpg" alt="Fabrício" width="120" height="120">
+                        <p>Desenvolvedor Web e Consultor em TI especializado em soluções tecnológicas com 5 anos de
+                            experiência.</p>
+                    </article>
+                    <article class="card-equipe">
+                        <h3>Maria</h3><img src="/img/maria.jpg" alt="Maria" width="120" height="120">
+                        <p>Analista de Sistemas e Especialista em Segurança da Informação com 7 anos de experiência.</p>
+                    </article>
+                    <article class="card-equipe">
+                        <h3>João</h3><img src="/img/joao.jpg" alt="João" width="120" height="120">
+                        <p>Gerente de Projetos e Consultor em Transformação Digital com 10 anos de experiência.</p>
+                    </article>
+                </div>
+            </div>
         </section>
-
-        <section id="contato">
-            <h2>Fale Conosco</h2>
-            <p>Quer iniciar um projeto conosco? Enquanto nosso formulário não fica pronto, envie um e-mail para [contato@techsolutions.com.br] ou chame no WhatsApp [(00) 90000-0000].</p>
+        <section id="servicos" class="faixa">
+            <div class="miolo">
+                <p class="chamada-servicos">Conheça nossas frentes de atuação desenhadas para escalar a sua operação.
+                </p>
+                <div class="linha-flex">
+                    <div class="col-esq"><img src="/img/Captura de tela 2026-11-18 131556.png" alt="Logo Tech Solutions" class="logo-img" width="80"
+                            height="80">
+                        <h2>Catálogo de Serviços</h2>
+                    </div>
+                    <div class="col-dir grade-3">
+                        <article class="card-branco"><svg class="icone-servico" width="28" height="28"
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                xmlns="http://w3.org">
+                                <polyline points="16 18 22 12 16 6" />
+                                <polyline points="8 6 2 12 8 18" />
+                            </svg>
+                            <h3>Desenvolvimento Web &amp; Mobile</h3>
+                            <p>Criação de plataformas digitais responsivas, APIs robustas e aplicativos nativos focados
+                                na experiência do usuário.</p>
+                        </article>
+                        <article class="card-branco"><svg class="icone-servico" width="28" height="28"
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                xmlns="http://w3.org">
+                                <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z" />
+                            </svg>
+                            <h3>Arquitetura Cloud &amp; DevOps</h3>
+                            <p>Implantação, monitoramento 24/7 e otimização de custos em ambientes AWS, Azure e Google
+                                Cloud.</p>
+                        </article>
+                        <article class="card-branco"><svg class="icone-servico" width="28" height="28"
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                xmlns="http://w3.org">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                            </svg>
+                            <h3>Consultoria em Cibersegurança</h3>
+                            <p>Auditoria de vulnerabilidades, adequação à LGPD e implementação de protocolos avançados
+                                de proteção de dados.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="faixa">
+            <div class="miolo linha-flex">
+                <div class="col-esq"><img src="/img/Captura de tela 2026-11-18 131556.png" alt="Logo Tech Solutions" class="logo-img" width="80"
+                        height="80">
+                    <h2>Comparativo de planos corporativos</h2>
+                </div>
+                <div class="col-dir">
+                    <table>
+                        <caption>Recursos e níveis de suporte incluídos nos planos mensais da Tech Solutions</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Recurso / Benefício</th>
+                                <th scope="col">Plano Start</th>
+                                <th scope="col">Plano Business</th>
+                                <th scope="col">Plano Enterprise</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">Monitoramento de Infraestrutura</th>
+                                <td>Horário Comercial</td>
+                                <td colspan="2">Monitoramento Contínuo 24/7</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Backup Automatizado</th>
+                                <td>Diário (Retenção 7 dias)</td>
+                                <td>A cada 6 horas</td>
+                                <td>Em tempo real (Multi-região)</td>
+                            </tr>
+                            <tr>
+                                <th scope="row" rowspan="2">Suporte Técnico</th>
+                                <td>Via E-mail e Chamados</td>
+                                <td>Chat e Telefone</td>
+                                <td>Gerente de Conta Dedicado</td>
+                            </tr>
+                            <tr>
+                                <td>SLA de 24 horas</td>
+                                <td>SLA de 4 horas</td>
+                                <td>SLA de 30 minutos</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Auditoria de Segurança (LGPD)</th>
+                                <td>Anual</td>
+                                <td>Semestral</td>
+                                <td>Mensal + Testes de Invasão</td>
+                            </tr>
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <th scope="row">Investimento Mensal</th>
+                                <td>R$ 1.490,00</td>
+                                <td>R$ 3.890,00</td>
+                                <td>Sob Consulta</td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+            </div>
+        </section>
+        <section id="blog" class="faixa">
+            <div class="miolo linha-flex">
+                <div class="col-esq"><img src="/img/Captura de tela 2026-11-18 131556.png" alt="Logo Tech Solutions" class="logo-img" width="80"
+                        height="80">
+                    <h2>Blog &amp; Artigos</h2>
+                </div>
+                <div class="col-dir">
+                    <article class="card-quadrado">
+                        <div class="blog-foto"><span class="badge-categoria">Automação &amp; TI</span><img
+                                src="/img/processos.jpg" alt="Automação de processos" width="750" height="180"></div>
+                        <div class="blog-corpo">
+                            <p>Processos manuais consomem tempo e freiam o crescimento do seu negócio. Investir nas
+                                ferramentas digitais certas transforma a sua rotina e gera resultados reais:</p>
+                            <ul>
+                                <li><strong>Mais agilidade:</strong> A automação elimina tarefas repetitivas e aumenta a
+                                    produtividade da equipe.</li>
+                                <li><strong>Menos erros:</strong> Sistemas modernos organizam seus dados e evitam o
+                                    retrabalho.</li>
+                                <li><strong>Clientes satisfeitos:</strong> Um atendimento mais rápido e eficiente
+                                    fortalece a sua marca.</li>
+                            </ul>
+                            <p>Na Tech Solutions, criamos soluções tecnológicas inovadoras para acelerar o sucesso da
+                                sua empresa.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section id="contato" class="faixa">
+            <div class="miolo linha-flex">
+                <div class="col-esq"><img src="/img/Captura de tela 2026-11-18 131556.png" alt="Logo Tech Solutions" class="logo-img" width="80"
+                        height="80">
+                    <h2>Fale Conosco</h2>
+                </div>
+                <div class="col-dir">
+                    <div class="card-quadrado contato-pad">
+                        <p>Quer iniciar um projeto conosco? Preencha o formulário ou envie um e-mail para
+                            [contato@techsolutions.com.br] ou chame no WhatsApp [(00) 90000-0000].</p>
+                        <form action="#" method="post" class="form-contato">
+                            <label for="nome">Nome:</label><input type="text" id="nome" name="nome" required>
+                            <label for="email">E-mail:</label><input type="email" id="email" name="email" required>
+                            <label for="plano">Plano:</label><select id="plano" name="plano">
+                                <option value="start">Plano Start</option>
+                                <option value="business">Plano Business</option>
+                                <option value="enterprise">Plano Enterprise</option>
+                            </select>
+                            <label for="mensagem">Mensagem:</label><textarea id="mensagem" name="mensagem" rows="3"
+                                required></textarea>
+                            <button type="submit" class="btn">Enviar</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
     </main>
-
-    <footer>
-        <p>&copy; 2026Tech Solutions Tecnologicas inovadoras para impulsionar o seu negécio.</p>
-        <p>Instagram: @Techsolutionsz </p>
-        <p><a href="#topo">Voltar ao topo</a></p>
+    <footer class="rodape">
+        <div class="miolo rodape-grid">
+            <div>
+                <p>&copy; 2026 Tech Solutions Tecnologias inovadoras para impulsionar o seu negócio.</p><a
+                    href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="link-social"><svg
+                        class="icone-social" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" xmlns="http://w3.org">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                    </svg>Instagram: @Techsolutionsz</a>
+            </div>
+            <a href="#topo" class="voltar-topo">Voltar ao topo</a>
+        </div>
     </footer>
-    
-    
 </body>
+
 </html>
